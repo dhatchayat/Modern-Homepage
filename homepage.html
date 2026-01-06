@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaaSPro - Modern SaaS Homepage</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset and basic styling */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { line-height: 1.6; color: #1f2937; background-color: #f9fafb; }
+
+    /* Container */
+    .container { width: 90%; max-width: 1200px; margin: 0 auto; }
+
+    /* Hero Section */
+    .hero { background: linear-gradient(135deg, #4f46e5, #6366f1); color: #fff; text-align: center; padding: 120px 20px 80px; }
+    .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.25rem; margin-bottom: 30px; }
+    .hero .btn { padding: 12px 30px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: all 0.3s; }
+    .btn-primary { background-color: #fff; color: #4f46e5; border: none; }
+    .btn-primary:hover { background-color: #e5e7eb; }
+    .btn-secondary { background-color: transparent; color: #fff; border: 2px solid #fff; margin-left: 15px; }
+    .btn-secondary:hover { background-color: #fff; color: #4f46e5; }
+
+    /* Features Section */
+    .features { padding: 80px 0; text-align: center; }
+    .features h2 { font-size: 2.5rem; margin-bottom: 50px; }
+    .feature-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+    .feature-card { background-color: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: transform 0.3s; }
+    .feature-card:hover { transform: translateY(-10px); }
+    .feature-card h3 { font-size: 1.5rem; margin-bottom: 15px; color: #4f46e5; }
+    .feature-card p { font-size: 1rem; color: #6b7280; }
+
+    /* Pricing Section */
+    .pricing { padding: 80px 0; text-align: center; }
+    .pricing h2 { font-size: 2.5rem; margin-bottom: 50px; }
+    .pricing-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+    .pricing-card { background-color: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: transform 0.3s; }
+    .pricing-card:hover { transform: translateY(-10px); }
+    .pricing-card h3 { font-size: 1.5rem; margin-bottom: 15px; color: #4f46e5; }
+    .pricing-card .price { font-size: 2rem; font-weight: 700; margin-bottom: 15px; }
+    .pricing-card ul { list-style: none; margin-bottom: 20px; color: #6b7280; }
+    .pricing-card ul li { margin: 10px 0; }
+    .pricing-card button { background-color: #4f46e5; color: #fff; border: none; padding: 12px 25px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: background 0.3s; }
+    .pricing-card button:hover { background-color: #6366f1; }
+
+    /* Testimonials Section */
+    .testimonials { padding: 80px 0; background-color: #f3f4f6; text-align: center; }
+    .testimonials h2 { font-size: 2.5rem; margin-bottom: 50px; }
+    .testimonial-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+    .testimonial-card { background-color: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+    .testimonial-card p { margin-bottom: 15px; color: #6b7280; }
+    .testimonial-card span { font-weight: 600; color: #4f46e5; }
+
+    /* Footer */
+    footer { background-color: #111827; color: #fff; text-align: center; padding: 40px 20px; font-size: 0.9rem; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+      .hero p { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Scale Your Business with SaaSPro</h1>
+      <p>Modern, fast, and reliable software solutions for teams of all sizes.</p>
+      <button class="btn btn-primary">Get Started</button>
+      <button class="btn btn-secondary">Learn More</button>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features container">
+    <h2>Features that Empower Your Team</h2>
+    <div class="feature-cards">
+      <div class="feature-card">
+        <h3>Analytics</h3>
+        <p>Get insights on your business with real-time dashboards and reports.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Collaboration</h3>
+        <p>Work seamlessly with your team, share files, and track progress.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Security</h3>
+        <p>Enterprise-grade security ensures your data is safe at all times.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing container">
+    <h2>Pricing Plans</h2>
+    <div class="pricing-cards">
+      <div class="pricing-card">
+        <h3>Basic</h3>
+        <div class="price">$19/mo</div>
+        <ul>
+          <li>5 Users</li>
+          <li>Basic Support</li>
+          <li>Analytics Dashboard</li>
+        </ul>
+        <button>Choose Plan</button>
+      </div>
+      <div class="pricing-card">
+        <h3>Pro</h3>
+        <div class="price">$49/mo</div>
+        <ul>
+          <li>20 Users</li>
+          <li>Priority Support</li>
+          <li>Advanced Analytics</li>
+        </ul>
+        <button>Choose Plan</button>
+      </div>
+      <div class="pricing-card">
+        <h3>Enterprise</h3>
+        <div class="price">Custom</div>
+        <ul>
+          <li>Unlimited Users</li>
+          <li>Dedicated Support</li>
+          <li>Custom Integrations</li>
+        </ul>
+        <button>Contact Sales</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials container">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-cards">
+      <div class="testimonial-card">
+        <p>“SaaSPro transformed our workflow. Highly recommended!”</p>
+        <span>- Alex J., CEO</span>
+      </div>
+      <div class="testimonial-card">
+        <p>“The analytics feature saved us hours of work every week.”</p>
+        <span>- Maria K., Product Manager</span>
+      </div>
+      <div class="testimonial-card">
+        <p>“Easy to use and reliable platform for our team.”</p>
+        <span>- John D., CTO</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 SaaSPro. All rights reserved.
+  </footer>
+
+</body>
+</html>
